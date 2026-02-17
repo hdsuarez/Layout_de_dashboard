@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Conectamos el CSS generado por Tailwind -->
+  <link rel="stylesheet" href="./output.css">
+
+  <title>Dashboard Día 5</title>
+</head>
+
+<!-- Fondo general -->
+<body class="bg-gray-100">
+  <div class="grid grid-cols-[250px_1fr] grid-rows-[60px_1fr] h-screen">
+    
+    <!-- Sidebar -->
+    <aside class="bg-gray-900 text-white row-span-2 p-6">
+      <h2 class="text-xl font-bold mb-6">Dashboard</h2>
+      <nav class="space-y-3">
+        <a href="#" class="block hover:bg-gray-700 p-2 rounded">Inicio</a>
+        <a href="#" class="block hover:bg-gray-700 p-2 rounded">Usuarios</a>
+        <a href="#" class="block hover:bg-gray-700 p-2 rounded">Reportes</a>
+      </nav>
+    </aside>
+
+    <!-- Header -->
+    <header class="bg-white shadow px-6 flex items-center justify-between">
+      <h1 class="text-lg font-semibold">Panel de Control</h1>
+      <div class="bg-gray-200 w-10 h-10 rounded-full"></div>
+    </header>
+
+    <!-- Content -->
+    <main class="p-6 overflow-y-auto">
+      <div class="bg-white p-6 rounded shadow">
+        <h2 class="text-xl font-bold mb-4">Contenido principal</h2>
+        <p>Aquí va el contenido dinámico del dashboard.</p>
+      </div>
+    </main>
+
+  </div>
+</body>
+
+</html>
